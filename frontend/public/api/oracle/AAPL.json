@@ -4,203 +4,203 @@
   "sector": "Technology",
   "sub_sector": "",
   "country": "USA",
-  "current_price": 345.67,
-  "market_cap": 5023340000000.0,
+  "current_price": 346.43,
+  "market_cap": 5034380000000.0,
   "shares_outstanding": 14530000000.0,
-  "beta": 1.07,
+  "beta": 1.06,
   "wacc": 7.5,
   "gf_value": null,
   "gf_valuation": "",
   "analyst_target": 360.0,
-  "average_thesis_fair_value": 210.52,
+  "average_thesis_fair_value": 207.39,
   "closest_to_stock_oracle": "N/A",
   "thesis_1": {
     "model_name": "Thesis 1: Adam Khoo VMI Core Model",
     "short_name": "Adam Khoo VMI",
     "document_source": "stock-oracle-blueprint.md",
-    "intrinsic_value": 230.41,
-    "margin_of_safety_pct": -50.0,
-    "price_to_iv": 1.5,
+    "intrinsic_value": 226.18,
+    "margin_of_safety_pct": -53.2,
+    "price_to_iv": 1.53,
     "signal": "Significantly Overvalued",
     "signal_badge": "danger",
-    "buy_under_30_pct": 161.29,
-    "buy_under_20_pct": 184.33,
+    "buy_under_30_pct": 158.33,
+    "buy_under_20_pct": 180.95,
     "starting_metric_name": "Operating Cash Flow",
-    "starting_metric_value": 170075162513.5428,
+    "starting_metric_value": 170080405405.4054,
     "discount_rate": 0.068,
     "discount_rate_pct": 6.8,
     "discount_rate_reason": "1.05 <= Beta < 1.15 -> 6.8% (Moderate Volatility)",
-    "beta_used": 1.07,
-    "growth_years_1_5": 0.08560000000000001,
-    "growth_years_6_10": 0.06420000000000001,
+    "beta_used": 1.06,
+    "growth_years_1_5": 0.0827,
+    "growth_years_6_10": 0.062025,
     "growth_years_11_20": 0.04,
-    "operational_pv": 3377423074380.5156,
-    "operational_pv_per_share": 232.44,
+    "operational_pv": 3316039516534.824,
+    "operational_pv_per_share": 228.22,
     "cash_per_share": 3.9,
     "debt_per_share": 5.94,
     "net_debt_adj_per_share": -2.04,
-    "equity_value": 3347829823380.5156,
+    "equity_value": 3286446265534.824,
     "shares_outstanding": 14530000000.0,
     "projections": [
       {
         "year": 1,
-        "projected_metric": 184633596424.70203,
-        "growth_rate": 0.08560000000000001,
+        "projected_metric": 184146054932.43243,
+        "growth_rate": 0.0827,
         "discount_factor": 0.9363295880149812,
-        "present_value": 172877899274.06555,
-        "cumulative_pv": 172877899274.06555
+        "present_value": 172421399749.46857,
+        "cumulative_pv": 172421399749.46857
       },
       {
         "year": 2,
-        "projected_metric": 200438232278.6565,
-        "growth_rate": 0.08560000000000001,
+        "projected_metric": 199374933675.3446,
+        "growth_rate": 0.0827,
         "discount_factor": 0.8767130973923045,
-        "present_value": 175726823456.85913,
-        "cumulative_pv": 348604722730.9247
+        "present_value": 174794615644.89664,
+        "cumulative_pv": 347216015394.36523
       },
       {
         "year": 3,
-        "projected_metric": 217595744961.70947,
-        "growth_rate": 0.08560000000000001,
+        "projected_metric": 215863240690.2956,
+        "growth_rate": 0.0827,
         "discount_factor": 0.8208924132886746,
-        "present_value": 178622696202.96463,
-        "cumulative_pv": 527227418933.8893
+        "present_value": 177200496590.57077,
+        "cumulative_pv": 524416511984.93604
       },
       {
         "year": 4,
-        "projected_metric": 236221940730.4318,
-        "growth_rate": 0.08560000000000001,
+        "projected_metric": 233715130695.38303,
+        "growth_rate": 0.0827,
         "discount_factor": 0.7686258551392083,
-        "present_value": 181566291196.57153,
-        "cumulative_pv": 708793710130.4608
+        "present_value": 179639492189.71063,
+        "cumulative_pv": 704056004174.6467
       },
       {
         "year": 5,
-        "projected_metric": 256442538856.95673,
-        "growth_rate": 0.08560000000000001,
+        "projected_metric": 253043372003.8912,
+        "growth_rate": 0.0827,
         "discount_factor": 0.7196871302801576,
-        "present_value": 184558394871.721,
-        "cumulative_pv": 893352105002.1819
+        "present_value": 182112058233.89484,
+        "cumulative_pv": 886168062408.5415
       },
       {
         "year": 6,
-        "projected_metric": 272906149851.57336,
-        "growth_rate": 0.06420000000000001,
+        "projected_metric": 268738387152.43256,
+        "growth_rate": 0.062025,
         "discount_factor": 0.673864354194904,
-        "present_value": 183901726425.5482,
-        "cumulative_pv": 1077253831427.7301
+        "present_value": 181093219705.85403,
+        "cumulative_pv": 1067261282114.3955
       },
       {
         "year": 7,
-        "projected_metric": 290426724672.0444,
-        "growth_rate": 0.06420000000000001,
+        "projected_metric": 285406885615.5622,
+        "growth_rate": 0.062025,
         "discount_factor": 0.6309591331412959,
-        "present_value": 183247394440.13895,
-        "cumulative_pv": 1260501225867.8691
+        "present_value": 180080081140.55212,
+        "cumulative_pv": 1247341363254.9478
       },
       {
         "year": 8,
-        "projected_metric": 309072120395.9896,
-        "growth_rate": 0.06420000000000001,
+        "projected_metric": 303109247695.86743,
+        "growth_rate": 0.062025,
         "discount_factor": 0.5907857051884793,
-        "present_value": 182595390602.2433,
-        "cumulative_pv": 1443096616470.1123
+        "present_value": 179072610649.15247,
+        "cumulative_pv": 1426413973904.1
       },
       {
         "year": 9,
-        "projected_metric": 328914550525.4122,
-        "growth_rate": 0.06420000000000001,
+        "projected_metric": 321909598784.2036,
+        "growth_rate": 0.062025,
         "discount_factor": 0.5531701359442689,
-        "present_value": 181945706628.19034,
-        "cumulative_pv": 1625042323098.3027
+        "present_value": 178070776521.22296,
+        "cumulative_pv": 1604484750425.323
       },
       {
         "year": 10,
-        "projected_metric": 350030864669.1436,
-        "growth_rate": 0.06420000000000001,
+        "projected_metric": 341876041648.7938,
+        "growth_rate": 0.062025,
         "discount_factor": 0.5179495654908886,
-        "present_value": 181298334263.78296,
-        "cumulative_pv": 1806340657362.0857
+        "present_value": 177074547223.73767,
+        "cumulative_pv": 1781559297649.0605
       },
       {
         "year": 11,
-        "projected_metric": 364032099255.90936,
+        "projected_metric": 355551083314.7456,
         "growth_rate": 0.04,
         "discount_factor": 0.4849715032686222,
-        "present_value": 176545194414.17065,
-        "cumulative_pv": 1982885851776.2563
+        "present_value": 172432143363.9393,
+        "cumulative_pv": 1953991441012.9998
       },
       {
         "year": 12,
-        "projected_metric": 378593383226.14575,
+        "projected_metric": 369773126647.33545,
         "growth_rate": 0.04,
         "discount_factor": 0.45409316785451515,
-        "present_value": 171916668717.91898,
-        "cumulative_pv": 2154802520494.1753
+        "present_value": 167911450466.7574,
+        "cumulative_pv": 2121902891479.757
       },
       {
         "year": 13,
-        "projected_metric": 393737118555.1916,
+        "projected_metric": 384564051713.2289,
         "growth_rate": 0.04,
         "discount_factor": 0.4251808687776359,
-        "present_value": 167409490137.29938,
-        "cumulative_pv": 2322212010631.4746
+        "present_value": 163509277608.07834,
+        "cumulative_pv": 2285412169087.8354
       },
       {
         "year": 14,
-        "projected_metric": 409486603297.3993,
+        "projected_metric": 399946613781.75806,
         "growth_rate": 0.04,
         "discount_factor": 0.39810942769441554,
-        "present_value": 163020477287.2578,
-        "cumulative_pv": 2485232487918.7324
+        "present_value": 159222517520.97516,
+        "cumulative_pv": 2444634686608.8105
       },
       {
         "year": 15,
-        "projected_metric": 425866067429.2953,
+        "projected_metric": 415944478333.0284,
         "growth_rate": 0.04,
         "discount_factor": 0.3727616364179921,
-        "present_value": 158746532189.83908,
-        "cumulative_pv": 2643979020108.5713
+        "present_value": 155048144402.44772,
+        "cumulative_pv": 2599682831011.2583
       },
       {
         "year": 16,
-        "projected_metric": 442900710126.4671,
+        "projected_metric": 432582257466.34955,
         "growth_rate": 0.04,
         "discount_factor": 0.3490277494550488,
-        "present_value": 154584638087.48373,
-        "cumulative_pv": 2798563658196.055
+        "present_value": 150983211777.66446,
+        "cumulative_pv": 2750666042788.923
       },
       {
         "year": 17,
-        "projected_metric": 460616738531.5258,
+        "projected_metric": 449885547765.00354,
         "growth_rate": 0.04,
         "discount_factor": 0.32680500885304187,
-        "present_value": 150531857313.65457,
-        "cumulative_pv": 2949095515509.71
+        "present_value": 147024850420.19757,
+        "cumulative_pv": 2897690893209.1206
       },
       {
         "year": 18,
-        "projected_metric": 479041408072.78687,
+        "projected_metric": 467880969675.6037,
         "growth_rate": 0.04,
         "discount_factor": 0.305997199300601,
-        "present_value": 146585329219.2891,
-        "cumulative_pv": 3095680844728.999
+        "present_value": 143170266326.78415,
+        "cumulative_pv": 3040861159535.905
       },
       {
         "year": 19,
-        "projected_metric": 498203064395.69836,
+        "projected_metric": 486596208462.62787,
         "growth_rate": 0.04,
         "discount_factor": 0.2865142315548698,
-        "present_value": 142742268153.61484,
-        "cumulative_pv": 3238423112882.614
+        "present_value": 139416738745.18307,
+        "cumulative_pv": 3180277898281.088
       },
       {
         "year": 20,
-        "projected_metric": 518131186971.5263,
+        "projected_metric": 506060056801.133,
         "growth_rate": 0.04,
         "discount_factor": 0.2682717523922002,
-        "present_value": 138999961497.9021,
-        "cumulative_pv": 3377423074380.5156
+        "present_value": 135761618253.73631,
+        "cumulative_pv": 3316039516534.824
       }
     ],
     "quality_checklist": [
@@ -253,32 +253,32 @@
     "model_name": "Thesis 2: Academic DFCF-20 + Gordon Perpetuity + Composite",
     "short_name": "Academic DFCF-20 + TV",
     "document_source": "stockoracle_valuation_blueprint.md",
-    "intrinsic_value": 229.64,
-    "composite_fair_value": 159.05,
-    "margin_of_safety_pct": -50.5,
-    "composite_mos_pct": -117.3,
+    "intrinsic_value": 227.26,
+    "composite_fair_value": 157.97,
+    "margin_of_safety_pct": -52.4,
+    "composite_mos_pct": -119.3,
     "signal": "Overvalued",
     "signal_badge": "danger",
-    "base_fcf": 136060130010.83423,
-    "discount_rate": 0.0955,
-    "discount_rate_pct": 9.55,
+    "base_fcf": 136064324324.32433,
+    "discount_rate": 0.095,
+    "discount_rate_pct": 9.5,
     "terminal_growth": 0.04,
     "terminal_growth_pct": 4.0,
-    "pv_forecast": 2113057551533.932,
-    "terminal_value_20": 7767299956041.619,
-    "pv_terminal_value": 1253205923665.2095,
-    "tv_contribution_pct": 37.2,
-    "enterprise_value": 3366263475199.1416,
-    "equity_value": 3336670224199.1416,
+    "pv_forecast": 2085259771846.8235,
+    "terminal_value_20": 7655308495609.866,
+    "pv_terminal_value": 1246465645475.7573,
+    "tv_contribution_pct": 37.4,
+    "enterprise_value": 3331725417322.581,
+    "equity_value": 3302132166322.581,
     "shares_outstanding": 14530000000.0,
     "multi_model_suite": {
-      "dcf_no_tv": 143.39,
-      "dfcf_with_tv": 229.64,
+      "dcf_no_tv": 141.48,
+      "dfcf_with_tv": 227.26,
       "dni_earnings": 134.42,
       "fair_pe": 200.13,
       "fair_ps": 125.23,
       "fair_pb": 30.84,
-      "composite_oracle_style": 159.05,
+      "composite_oracle_style": 157.97,
       "weights": {
         "dcf": 0.25,
         "dfcf": 0.25,
@@ -290,53 +290,53 @@
     },
     "sensitivity_matrix": [
       {
-        "discount_rate": 8.05,
+        "discount_rate": 8.0,
         "values": [
           {
             "terminal_growth": 3.0,
-            "intrinsic_value": 287.4
+            "intrinsic_value": 284.64
           },
           {
             "terminal_growth": 4.0,
-            "intrinsic_value": 319.43
+            "intrinsic_value": 316.92
           },
           {
             "terminal_growth": 5.0,
-            "intrinsic_value": 372.48
+            "intrinsic_value": 370.72
           }
         ]
       },
       {
-        "discount_rate": 9.55,
+        "discount_rate": 9.5,
         "values": [
           {
             "terminal_growth": 3.0,
-            "intrinsic_value": 215.77
+            "intrinsic_value": 213.37
           },
           {
             "terminal_growth": 4.0,
-            "intrinsic_value": 229.64
+            "intrinsic_value": 227.26
           },
           {
             "terminal_growth": 5.0,
-            "intrinsic_value": 249.61
+            "intrinsic_value": 247.33
           }
         ]
       },
       {
-        "discount_rate": 11.05,
+        "discount_rate": 11.0,
         "values": [
           {
             "terminal_growth": 3.0,
-            "intrinsic_value": 171.4
+            "intrinsic_value": 169.36
           },
           {
             "terminal_growth": 4.0,
-            "intrinsic_value": 178.26
+            "intrinsic_value": 176.21
           },
           {
             "terminal_growth": 5.0,
-            "intrinsic_value": 187.39
+            "intrinsic_value": 185.35
           }
         ]
       }
@@ -344,163 +344,163 @@
     "projections": [
       {
         "year": 1,
-        "projected_fcf": 147706877139.76163,
-        "growth_rate": 0.08560000000000001,
-        "discount_factor": 0.9128251939753538,
-        "present_value": 134830558776.59665,
-        "cumulative_pv": 134830558776.59665
+        "projected_fcf": 147316843945.94595,
+        "growth_rate": 0.0827,
+        "discount_factor": 0.9132420091324202,
+        "present_value": 134535930544.24289,
+        "cumulative_pv": 134535930544.24289
       },
       {
         "year": 2,
-        "projected_fcf": 160350585822.9252,
-        "growth_rate": 0.08560000000000001,
-        "discount_factor": 0.8332498347561422,
-        "present_value": 133612099140.00302,
-        "cumulative_pv": 268442657916.59967
+        "projected_fcf": 159499946940.2757,
+        "growth_rate": 0.0827,
+        "discount_factor": 0.8340109672442193,
+        "present_value": 133024705023.06099,
+        "cumulative_pv": 267560635567.3039
       },
       {
         "year": 3,
-        "projected_fcf": 174076595969.36758,
-        "growth_rate": 0.08560000000000001,
-        "discount_factor": 0.760611442041207,
-        "present_value": 132404650685.88524,
-        "cumulative_pv": 400847308602.4849
+        "projected_fcf": 172690592552.23645,
+        "growth_rate": 0.0827,
+        "discount_factor": 0.7616538513645839,
+        "present_value": 131530454911.84302,
+        "cumulative_pv": 399091090479.1469
       },
       {
         "year": 4,
-        "projected_fcf": 188977552584.34543,
-        "growth_rate": 0.08560000000000001,
-        "discount_factor": 0.6943052871211384,
-        "present_value": 131208113906.52397,
-        "cumulative_pv": 532055422509.0089
+        "projected_fcf": 186972104556.30643,
+        "growth_rate": 0.0827,
+        "discount_factor": 0.6955742934836383,
+        "present_value": 130052989527.9018,
+        "cumulative_pv": 529144080007.0487
       },
       {
         "year": 5,
-        "projected_fcf": 205154031085.56537,
-        "growth_rate": 0.08560000000000001,
-        "discount_factor": 0.6337793583944669,
-        "present_value": 130022390193.44814,
-        "cumulative_pv": 662077812702.457
+        "projected_fcf": 202434697603.11298,
+        "growth_rate": 0.0827,
+        "discount_factor": 0.6352276652818615,
+        "present_value": 128592120330.46509,
+        "cumulative_pv": 657736200337.5138
       },
       {
         "year": 6,
-        "projected_fcf": 218324919881.25867,
-        "growth_rate": 0.06420000000000001,
-        "discount_factor": 0.5785297657640045,
-        "present_value": 126307464759.34962,
-        "cumulative_pv": 788385277461.8066
+        "projected_fcf": 214990709721.94604,
+        "growth_rate": 0.062025,
+        "discount_factor": 0.5801165892985036,
+        "present_value": 124719677254.75998,
+        "cumulative_pv": 782455877592.2738
       },
       {
         "year": 7,
-        "projected_fcf": 232341379737.63547,
-        "growth_rate": 0.06420000000000001,
-        "discount_factor": 0.5280965456540434,
-        "present_value": 122698680051.93964,
-        "cumulative_pv": 911083957513.7463
+        "projected_fcf": 228325508492.44977,
+        "growth_rate": 0.062025,
+        "discount_factor": 0.5297868395420124,
+        "present_value": 120963849531.03789,
+        "cumulative_pv": 903419727123.3116
       },
       {
         "year": 8,
-        "projected_fcf": 247257696316.79172,
-        "growth_rate": 0.06420000000000001,
-        "discount_factor": 0.48205983172436645,
-        "present_value": 119193003479.02711,
-        "cumulative_pv": 1030276960992.7734
+        "projected_fcf": 242487398156.69397,
+        "growth_rate": 0.062025,
+        "discount_factor": 0.4838235977552625,
+        "present_value": 117321125386.48448,
+        "cumulative_pv": 1020740852509.7961
       },
       {
         "year": 9,
-        "projected_fcf": 263131640420.3297,
-        "growth_rate": 0.06420000000000001,
-        "discount_factor": 0.4400363594015212,
-        "present_value": 115787489093.91205,
-        "cumulative_pv": 1146064450086.6855
+        "projected_fcf": 257527679027.3629,
+        "growth_rate": 0.062025,
+        "discount_factor": 0.4418480344796918,
+        "present_value": 113788098802.35725,
+        "cumulative_pv": 1134528951312.1533
       },
       {
         "year": 10,
-        "projected_fcf": 280024691735.3149,
-        "growth_rate": 0.06420000000000001,
-        "discount_factor": 0.40167627512690207,
-        "present_value": 112479275119.80028,
-        "cumulative_pv": 1258543725206.4858
+        "projected_fcf": 273500833319.0351,
+        "growth_rate": 0.062025,
+        "discount_factor": 0.40351418673944456,
+        "present_value": 110361466329.29083,
+        "cumulative_pv": 1244890417641.444
       },
       {
         "year": 11,
-        "projected_fcf": 291225679404.7275,
+        "projected_fcf": 284440866651.7965,
         "growth_rate": 0.04,
-        "discount_factor": 0.36666022375801194,
-        "present_value": 106780872774.61642,
-        "cumulative_pv": 1365324597981.1023
+        "discount_factor": 0.36850610661136496,
+        "present_value": 104818196331.01596,
+        "cumulative_pv": 1349708613972.46
       },
       {
         "year": 12,
-        "projected_fcf": 302874706580.9166,
+        "projected_fcf": 295818501317.8684,
         "growth_rate": 0.04,
-        "discount_factor": 0.3346966898749539,
-        "present_value": 101371161739.4807,
-        "cumulative_pv": 1466695759720.583
+        "discount_factor": 0.3365352571793287,
+        "present_value": 99553355419.41243,
+        "cumulative_pv": 1449261969391.8723
       },
       {
         "year": 13,
-        "projected_fcf": 314989694844.15326,
+        "projected_fcf": 307651241370.5831,
         "growth_rate": 0.04,
-        "discount_factor": 0.3055195708580136,
-        "present_value": 96235516393.48238,
-        "cumulative_pv": 1562931276114.0654
+        "discount_factor": 0.30733813441034585,
+        "present_value": 94552958571.86203,
+        "cumulative_pv": 1543814927963.7344
       },
       {
         "year": 14,
-        "projected_fcf": 327589282637.91943,
+        "projected_fcf": 319957291025.4065,
         "growth_rate": 0.04,
-        "discount_factor": 0.2788859615317331,
-        "present_value": 91360052075.96684,
-        "cumulative_pv": 1654291328190.0322
+        "discount_factor": 0.280674095351914,
+        "present_value": 89803723209.80504,
+        "cumulative_pv": 1633618651173.5393
       },
       {
         "year": 15,
-        "projected_fcf": 340692853943.43616,
+        "projected_fcf": 332755582666.4227,
         "growth_rate": 0.04,
-        "discount_factor": 0.25457413193220735,
-        "present_value": 86731587548.15657,
-        "cumulative_pv": 1741022915738.1887
+        "discount_factor": 0.2563233747506064,
+        "present_value": 85293033916.16187,
+        "cumulative_pv": 1718911685089.7012
       },
       {
         "year": 16,
-        "projected_fcf": 354320568101.1737,
+        "projected_fcf": 346065805973.0797,
         "growth_rate": 0.04,
-        "discount_factor": 0.23238168136212448,
-        "present_value": 82337609356.53387,
-        "cumulative_pv": 1823360525094.7227
+        "discount_factor": 0.23408527374484603,
+        "present_value": 81008908924.93913,
+        "cumulative_pv": 1799920594014.6404
       },
       {
         "year": 17,
-        "projected_fcf": 368493390825.2206,
+        "projected_fcf": 359908438212.0028,
         "growth_rate": 0.04,
-        "discount_factor": 0.21212385336570014,
-        "present_value": 78166238001.63872,
-        "cumulative_pv": 1901526763096.3613
+        "discount_factor": 0.21377650570305576,
+        "present_value": 76939968294.0061,
+        "cumulative_pv": 1876860562308.6465
       },
       {
         "year": 18,
-        "projected_fcf": 383233126458.22943,
+        "projected_fcf": 374304775740.483,
         "growth_rate": 0.04,
-        "discount_factor": 0.19363199759534472,
-        "present_value": 74206195820.81631,
-        "cumulative_pv": 1975732958917.1777
+        "discount_factor": 0.19522968557356693,
+        "present_value": 73075403676.49898,
+        "cumulative_pv": 1949935965985.1455
       },
       {
         "year": 19,
-        "projected_fcf": 398562451516.55865,
+        "projected_fcf": 389276966770.1023,
         "growth_rate": 0.04,
-        "discount_factor": 0.1767521657648058,
-        "present_value": 70446776498.08215,
-        "cumulative_pv": 2046179735415.2598
+        "discount_factor": 0.17829195029549488,
+        "present_value": 69404949610.55609,
+        "cumulative_pv": 2019340915595.7017
       },
       {
         "year": 20,
-        "projected_fcf": 414504949577.221,
+        "projected_fcf": 404848045440.9064,
         "growth_rate": 0.04,
-        "discount_factor": 0.16134382999982272,
-        "present_value": 66877816118.67223,
-        "cumulative_pv": 2113057551533.932
+        "discount_factor": 0.16282369889999534,
+        "present_value": 65918856251.12177,
+        "cumulative_pv": 2085259771846.8235
       }
     ]
   },
@@ -508,46 +508,46 @@
     "model_name": "Thesis 3: Dynamic Multi-Modal Routing & OracleIQ\u2122 6D Framework",
     "short_name": "Dynamic Routing + OracleIQ",
     "document_source": "A Comprehensive Blueprint for Algorithmic.md",
-    "intrinsic_value": 171.5,
-    "margin_of_safety_pct": -101.6,
+    "intrinsic_value": 168.74,
+    "margin_of_safety_pct": -105.3,
     "signal": "Overvalued",
     "signal_badge": "danger",
     "routing_type": "DFCF-20 (Median Deceleration Staging)",
     "routing_rationale": "Standard operating enterprise. 3-epoch projection with median stepdown and hurdle rate floor.",
     "routed_details": {
       "base_metric": "Free Cash Flow (TTM)",
-      "base_value": 136060130010.83423,
-      "near_term_g1": 0.08560000000000001,
-      "median_mid_term_g2": 0.06280000000000001,
+      "base_value": 136064324324.32433,
+      "near_term_g1": 0.0827,
+      "median_mid_term_g2": 0.06135,
       "terminal_g3": 0.04,
       "discount_rate": 0.075,
-      "pv_total": 2521427446342.6934
+      "pv_total": 2481333520634.2373
     },
     "oracle_iq": {
-      "total_score": 47.8,
+      "total_score": 47.7,
       "predictability": 70.0,
       "profitability": 69.3,
-      "growth": 36.0,
+      "growth": 35.4,
       "financial_strength": 68.5,
       "oracle_moat": 39.9,
       "valuation": 0.0
     },
     "momentum": {
-      "sma50": -0.0001,
-      "sma200": 0.1068,
-      "rsi": 53.05,
+      "sma50": 0.0019,
+      "sma200": 0.1076,
+      "rsi": 53.8,
       "stage_2_uptrend": false,
-      "signal": "Bearish Downtrend"
+      "signal": "Neutral / Consolidating"
     }
   },
   "raw_metrics": {
-    "pe": 38.52,
-    "forward_pe": 32.99,
-    "ps": 10.49,
-    "pb": 44.81,
-    "pfcf": 36.92,
-    "fcf": 136060130010.83423,
-    "ocf": 170075162513.5428,
+    "pe": 38.6,
+    "forward_pe": 35.48,
+    "ps": 10.51,
+    "pb": 44.91,
+    "pfcf": 37.0,
+    "fcf": 136064324324.32433,
+    "ocf": 170080405405.4054,
     "income": 132180000000.0,
     "sales": 478830000000.0,
     "total_cash": 56667000000.0,
@@ -559,6 +559,6 @@
     "roic": 0.0,
     "f_score": "",
     "z_score": null,
-    "growth_g1": 0.08560000000000001
+    "growth_g1": 0.0827
   }
 }
